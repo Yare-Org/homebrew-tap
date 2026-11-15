@@ -1,8 +1,8 @@
 class YareDoctor < Formula
   desc "Read-only check of what your coding agents are running on a Mac"
   homepage "https://github.com/Yare-Org/yare-doctor"
-  url "https://github.com/Yare-Org/yare-doctor/releases/download/v0.3.0/yare-doctor.sh"
-  sha256 "0f7223b0c2ca3570ccc5260bb2eba93f4ddf0b9b415806bf88267fa476aca42f"
+  url "https://github.com/Yare-Org/yare-doctor/releases/download/v0.3.1/yare-doctor.sh"
+  sha256 "5c32f62e25634069ae6c1aa6b1835facb888840205fce5594f5f088821375fb5"
   license "MIT"
   head "https://github.com/Yare-Org/yare-doctor.git", branch: "main"
 
