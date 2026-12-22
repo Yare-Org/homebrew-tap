@@ -2,10 +2,10 @@
 
 ```sh
 brew install yare-org/tap/yare-doctor
-yare-doctor --watch 60
+yare-doctor week
 ```
 
-[yare-doctor](https://github.com/Yare-Org/yare-doctor) is a read-only script that shows what your coding agents are running on your Mac. Read the formula and the script before you install.
+[yare-doctor](https://github.com/Yare-Org/yare-doctor) is a read-only script that shows whether your coding agents got in each other's way, and what they are running. It works on macOS and Linux. Read the formula and the script before you install.
 
 ## About this tap
 
